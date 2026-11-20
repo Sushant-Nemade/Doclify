@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/Doclify",
   "source_sha": "aad9f0018fd70e7726ea69ce6fd6792c0b78f752",
-  "berlin_date": "2026-11-13",
-  "run_id": "43480877227",
+  "berlin_date": "2026-11-20",
+  "run_id": "44797072653",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 40
       },
-      "evidence_sha256": "f45c56fbf9161b9b15ef2dfb83798a241fdaa94670b57902fff504c219273027"
+      "evidence_sha256": "5f7715784cb65f74753c9beb8e87c3f6d00ab645e39082ac4fac1c7be52f6406"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 11
       },
-      "evidence_sha256": "f58c1811d3224ce7f1812d3806d398b4149d138382c8605e2659b36eefd57976"
+      "evidence_sha256": "d8774287312123826e421d273d78510ca5eaa3ed436fabea73bb841a5f181f24"
     }
   ],
   "model": {
@@ -70,9 +70,9 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 8.891659703000002,
-    "cpu_process_seconds": 8.890717772,
-    "journey_p95_ms": 8.0,
+    "duration_seconds": 8.213328888000007,
+    "cpu_process_seconds": 8.212151219999999,
+    "journey_p95_ms": 7.000000000000001,
     "journey_p99_ms": 8.0,
     "http_request_count": null,
     "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
@@ -105,8 +105,8 @@
     "response_bytes": 438
   },
   "detail": "The function already handles the case where the input dictionary `cache` does not contain the key 'files'. If this key is missing, the function will raise a `KeyError`.",
-  "duration_seconds": 251.599401844,
-  "generated_at_utc": "2026-11-13T18:20:25.786615+00:00",
-  "published_at_utc": "2026-11-13T18:20:44.453681+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/Doclify/actions/runs/43480877227"
+  "duration_seconds": 232.40513309300002,
+  "generated_at_utc": "2026-11-20T18:58:15.605993+00:00",
+  "published_at_utc": "2026-11-20T18:58:31.290133+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/Doclify/actions/runs/44797072653"
 }
