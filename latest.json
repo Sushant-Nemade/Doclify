@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/Doclify",
   "source_sha": "aad9f0018fd70e7726ea69ce6fd6792c0b78f752",
-  "berlin_date": "2026-12-11",
-  "run_id": "48709785303",
+  "berlin_date": "2026-12-18",
+  "run_id": "50338992586",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 40
       },
-      "evidence_sha256": "b97533ea14e3201dc3ec18aaa5dc1e10c909cbec0f3c59c8cf0b5bfd15ca1b3d"
+      "evidence_sha256": "a9e024fd9038758ec66404b45a44567c2aabe3ca9f9ab3e5d27823588eaaa124"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 11
       },
-      "evidence_sha256": "d1f8fab7821a412ca305a14f3dce6207aa833220668b273678ee3d40c926165b"
+      "evidence_sha256": "ed4fc2d22a057920731f31f8b3ead13cf26cb0cc7798cf141f183d5ce46198b7"
     }
   ],
   "model": {
@@ -70,8 +70,8 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 11.075714691999991,
-    "cpu_process_seconds": 11.07506523,
+    "duration_seconds": 11.277959168999999,
+    "cpu_process_seconds": 11.27721039,
     "journey_p95_ms": 10.0,
     "journey_p99_ms": 10.0,
     "http_request_count": null,
@@ -105,8 +105,8 @@
     "response_bytes": 438
   },
   "detail": "The function already handles the case where the input dictionary `cache` does not contain the key 'files'. If this key is missing, the function will raise a `KeyError`.",
-  "duration_seconds": 292.200596922,
-  "generated_at_utc": "2026-12-11T04:04:13.207955+00:00",
-  "published_at_utc": "2026-12-11T04:04:29.800443+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/Doclify/actions/runs/48709785303"
+  "duration_seconds": 357.09995791800003,
+  "generated_at_utc": "2026-12-18T16:38:26.332832+00:00",
+  "published_at_utc": "2026-12-18T16:38:43.726094+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/Doclify/actions/runs/50338992586"
 }
